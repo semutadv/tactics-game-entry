@@ -6,7 +6,8 @@
 
 A complete turn-based tactics game built for the make.fun
 [best turn-based tactics game](https://make.fun/c/best-turn-based-tactics-game-20261213-1600)
-competition. Static files, no network, desktop browser, keyboard + mouse.
+competition ([bounty page](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)).
+Static files, no network, desktop browser, keyboard + mouse.
 
 Command five heroes — Ember Knight, Thorn Archer, Cinder Mage, Dawn Cleric
 and a wyvern lancer who flies over rivers — across three maps (Ember Ford,
