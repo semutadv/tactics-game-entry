@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall Tactics — Banner of the Ashen Vale</title>
+<meta name="description" content="A complete turn-based tactics game: five heroes, three maps, movement and attack ranges, damage forecasts, terrain, skills and an enemy that hunts your healer.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand"><span class="sigil">✦</span><div><h1>EMBERFALL TACTICS</h1><p>Banner of the Ashen Vale</p></div></div>
+    <div id="turn-order" aria-label="Turn order"></div>
+    <div class="top-actions">
+      <button id="btn-help" title="Help (H)">? Help</button>
+      <button id="btn-sound" title="Sound (M)">♪ On</button>
+      <button id="btn-pause" title="Pause (P)">❚❚ Pause</button>
+    </div>
+  </header>
+  <main id="stage">
+    <section id="board-wrap">
+      <canvas id="board" width="864" height="648" tabindex="0" aria-label="Tactics board"></canvas>
+      <div id="banner" class="hidden"></div>
+      <div id="objective"></div>
+    </section>
+    <aside id="panel">
+      <div id="phase-card">
+        <div><span id="phase-label">PLAYER PHASE</span><span id="round-label">Round 1</span></div>
+        <div id="map-label">Map 1 · Ember Ford</div>
+        <div class="meter"><i id="army-meter"></i></div>
+        <div id="army-count"></div>
+      </div>
+      <div id="unit-card"></div>
+      <div id="forecast" class="hidden"></div>
+      <div id="actions">
+        <button id="btn-attack">⚔ Attack</button>
+        <button id="btn-skill">✦ Skill</button>
+        <button id="btn-wait">◷ Wait</button>
+        <button id="btn-undo">↩ Undo move</button>
+        <button id="btn-end" class="primary">End Turn ▶</button>
+      </div>
+      <div id="terrain-card"></div>
+      <ol id="log" aria-label="Battle log"></ol>
+      <div id="keys">Click / Enter select · WASD cursor · Tab next unit · E end turn · Esc cancel</div>
+    </aside>
+  </main>
+</div>
+
+<div id="overlay" class="overlay">
+  <div class="sheet" id="sheet"></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
